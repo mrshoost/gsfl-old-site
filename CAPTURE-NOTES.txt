@@ -1,0 +1,24 @@
+GET SOLD FL — OLD WordPress front-end capture (design reference for Google Stitch)
+==================================================================================
+Captured: 2026-06-04 by gsfl-website.lead (task 64a4a76e)
+Target: OLD WordPress/EasyWP site, addressed at ORIGIN IP 63.250.43.147 (Host: getsoldfl.com)
+        via temporary /etc/hosts pin (both wget mirror AND headless-chrome screenshots).
+        getsoldfl.com public DNS now serves the NEW Astro/Pages build — that was NOT captured.
+
+SANITY CHECK (proves this is the OLD WP design, not the new Astro build):
+  - meta generator: "WordPress 7.0", "Elementor 3.26.4", "Site Kit by Google"
+  - asset paths: wp-content/, wp-includes/, wp-json/ throughout markup
+  - server: nginx (EasyWP); 85KB Elementor HTML home (vs ~30KB Astro)
+  - NO /es/ mirror and NO Organization JSON-LD (the new-site tells) present
+  - title: "Get Sold FL - We Buy Houses"
+
+CONTENTS:
+  mirror/             wget --mirror --page-requisites --convert-links --adjust-extension
+                      (HTML+CSS+JS+fonts+images, links rewritten for offline viewing)
+  screenshots/        full-page PNGs, 7 pages x 2 viewports (desktop 1440w / mobile 390w)
+                      named <page>-1440.png / <page>-390.png
+  page-inventory.txt  page list (source: Yoast /sitemap_index.xml -> /page-sitemap.xml)
+
+PAGE INVENTORY (7 pages):
+  /  /how-it-works/  /how-we-buy-houses/  /we-buy-houses-fort-lauderdale/
+  /about/  /lead/  /privacy-policy/
